@@ -14,7 +14,7 @@ In order to find out the segmented address and pixel format, you can use either 
 
 Hit **Save** after you're done filling the template.
 
-For reference, you can also look at the `Eyes.json` and `CHMB.json` that come with kataraktaCS.
+For reference, you can also look at the `Eyes.json` and `CHMB.json` files that come with kataraktaCS.
 
 After that, select the folder again, hit **Create Folder Settings** and select the newly created file. Select the template that you just created. Using the **Cover subfolders** checkbox, you can also select if the template will also be used in any subfolders of this folder.
 
