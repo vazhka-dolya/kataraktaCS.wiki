@@ -3,10 +3,10 @@ Templates are files that are used to identify textures in a folder. They can con
 In order to create templates and Folder Settings, go to **Options** -> **Open Template Manager**, where you'll see all directories inside kataraktaCS's folder. Select a directory where you'd like to create a template, press **Create Template**, and then press on the newly created template file. From there, you can change the Template's filename, title, and description.
 
 Use the **Add Texture** button to add a texture to identify, and then select the newly created texture. You can first give that texture a title and select whether it appears in the texture preview or not, and then comes the part of actually identifying the texture:
-- Under **Texture pack filename**, you can write the filename of the texture that appears when dumping it through a graphics plugin (note that the game name and extension will be automatically removed since they are not obligatory for identifying the texture).
+- Under **Texture pack filename**, you can write the filename of the texture that appears when dumping it through a graphics plugin (note that the game name and extension will be automatically removed, since they are not obligatory for identifying the texture).
 - Under **Alternative filename**, you can write the filename to use for the texture if there's no texture pack filename.
-- In **Segmented address** you write where the texture is stored in the game's memory.
-- In **Pixel format** you select the format that the texture is stored in inside the game's memory.
+- In **Segmented address**, you write where the texture is stored in the game's memory.
+- In **Pixel format**, you select the format that the texture is stored in inside the game's memory.
 
 In order to find out the segmented address and pixel format, you can use either kataraktaCS's built-in **Texture Search**, or [Quad64](https://github.com/DavidSM64/Quad64):
 - For **Texture Search**, go to the location where the needed texture is loaded, hit **Scan for Textures**, select the texture on the list and there you'll find the segmented address and pixel format. Make sure you are copying the segmented address specifically, not the virtual address below. Keep in mind that the **Texture Search** feature is still WIP and will not work 100% of the time, so you'll still have to resort to Quad64 in some cases.
