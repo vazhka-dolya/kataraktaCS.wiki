@@ -26,7 +26,7 @@ After that, select the folder again, hit **Create Folder Settings** and select t
   <img src="https://github.com/vazhka-dolya/kataraktaCS/blob/main/GitHubImg/eng_template_manager_2.png"/>
 </p>
 
-You should now see your textures previewed and have the ability to be applied when you select the folder:
+When you select the folder in kataraktaCS's main window, you should now see your textures previewed and have the ability to apply them:
 
 <p align="center">
   <img src="https://github.com/vazhka-dolya/kataraktaCS/blob/main/GitHubImg/eng_finished_template_showcase.png"/>
