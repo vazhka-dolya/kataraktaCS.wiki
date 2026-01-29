@@ -1,4 +1,4 @@
-Whenever applying a texture in RAM, kataraktaCS will create a special cache file that stores preprocessed texture data to make applying faster next time. Do not confuse this with the “Cache.ini” files that some graphics plugins create—these are two completely different things.
+Whenever applying a texture in RAM, kataraktaCS will create a special cache file that stores preprocessed texture data to make applying faster next time. Do not confuse this with the `Cache.ini` files that some graphics plugins create—these are two completely different things.
 
 Note that the cache gets refreshed each time you apply textures, so any changes to them will get cached next time you apply them.
 
